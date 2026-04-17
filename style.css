@@ -1,0 +1,10 @@
+body{
+  font-family: sans-serif;
+  
+}
+heaader{
+    background-color: lightcyan;
+    display: flex;
+    justify-content: no-space;
+    padding: 100px;
+}
